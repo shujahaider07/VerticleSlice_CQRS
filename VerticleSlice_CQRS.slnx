@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Domain/Application.csproj" />
+  <Project Path="Feature/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="VerticleSlice_CQRS/VerticleSlice_CQRS.csproj" />
+</Solution>

@@ -1,0 +1,95 @@
+@VerticleSlice_CQRS_HostAddress = http://localhost:5083
+
+# =========================
+# WEATHER FORECAST (default)
+# =========================
+GET {{VerticleSlice_CQRS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# =========================
+# CREATE PRODUCT
+# =========================
+POST {{VerticleSlice_CQRS_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Laptop",
+  "price": 50000
+}
+
+###
+
+# =========================
+# GET ALL PRODUCTS
+# =========================
+GET {{VerticleSlice_CQRS_HostAddress}}/api/products/GetAllProduct
+Accept: application/json
+
+###
+
+# =========================
+# GET PRODUCT BY ID
+# =========================
+GET {{VerticleSlice_CQRS_HostAddress}}/api/products/1
+Accept: application/json
+
+###
+
+# =========================
+# USER CONTROLLER
+# Example calls for a typical UserController (adjust routes/body to match your controller)
+# =========================
+
+
+# Create user
+POST {{VerticleSlice_CQRS_HostAddress}}/api/users/createUser
+Content-Type: application/json
+
+{
+  "FirstName": "Shuja",
+  "Email": "ali"
+}
+
+###
+
+# Authenticate (if your controller exposes auth)
+POST {{VerticleSlice_CQRS_HostAddress}}/api/users/authenticate
+Content-Type: application/json
+
+{
+  "username": "alice",
+  "password": "P@ssw0rd"
+}
+
+###
+
+# Get all users
+GET {{VerticleSlice_CQRS_HostAddress}}/api/users
+Accept: application/json
+
+###
+
+# Get user by id
+GET {{VerticleSlice_CQRS_HostAddress}}/api/users/getUserById/3
+Accept: application/json
+
+###
+
+# Update user
+PUT {{VerticleSlice_CQRS_HostAddress}}/api/users/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "username": "alice.updated",
+  "email": "alice.updated@example.com"
+}
+
+###
+
+# Delete user
+DELETE {{VerticleSlice_CQRS_HostAddress}}/api/users/1
+
+###
