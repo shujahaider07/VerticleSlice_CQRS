@@ -22,4 +22,15 @@ A modern **Clean Architecture** implementation using **Vertical Slice Architectu
 - **Database**: Entity Framework Core (Code First)
 - **Others**: Result Pattern, Global Exception Handling, Logging, Dependency Injection
 
-### 📁 Project Structure
+### 📁 Project Structures
+VerticleSlice_CQRS/
+├── Domain/                 # Entities, Value Objects, Enums, Domain Events
+├── Feature/                # All Features (Vertical Slices)
+│   └── Product/
+│       ├── Commands/
+│       ├── Queries/
+│       ├── Handlers/
+│       └── DTOs/
+├── Infrastructure/         # DbContext, Repositories, Configurations, Migrations
+├── VerticleSlice_CQRS/     # Presentation Layer (Controllers, Program.cs, Middleware)
+└── VerticleSlice_CQRS.sln
